@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html data-bs-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="js/jquery.min.js"></script>
+	<title>Setting</title>
+    <script>
+        var debugip="";
+    function get_sysinfo(){
+        const Url=debugip+'/api/system/info';
+        $.ajax({
+            url:Url,
+            type:"GET", //or POST
+            // data:data, //if the type is POST
+            //dataType:JSON, // or HTML,XML,TXT,jsonp
+            success:function(result){
+                //wifi
+                $("#bitdsk-wifissid").attr("value",result.ssid);
+                $("#bitdsk-wifiPassword").attr("value",result.wifiPass);
+
+                //pool
+                $("#bitdsk-poolurl").attr("value",result.stratumURL);
+                $("#bitdsk-poolport").attr("value",result.stratumPort);
+                $("#bitdsk-pooluser").attr("value",result.stratumUser);
+                $("#bitdsk-poolpassword").attr("value",result.stratumPassword);
+
+                //staticip
+                $("#bitdsk-enstaticip").attr("value",result.staticipopen);
+                $("#staticip-bitdsk").attr("value",result.staticip);
+                $("#netmask-bitdsk").attr("value",result.staticnetmask);
+                $("#gatewaybitdsk").attr("value",result.staticopengw);
+                $("#bitdskdnsmain").attr("value",result.dnsmain);
+                $("#dnsbackup-dsk").attr("value",result.dnsbackup);
+                $("#dsk-dnsfallback").attr("value",result.dnsfallback);
+
+                //weatherTime
+                $("#winterface").attr("value",result.tianqijiekou);
+                $("#weatherapisecret").attr("value",result.xinzhimiyao);
+                $("#tinterface").attr("value",result.wendudanwei);
+                $("#bitdskos-city").attr("value",result.chengshi);
+                $("#latitudeandlongitude").attr("value",result.jingweidu);
+                $("#timezone-bitdsker").attr("value",result.shiqu);
+                $("#sntpserver").attr("value",result.ntpserver);
+
+                //coin price
+                $("#enableprice").attr("value",result.mycoinopen);
+                $("#coinname1").attr("value",result.coinname1);
+                $("#coinname2").attr("value",result.coinname2);
+                $("#coinname3").attr("value",result.coinname3);
+                $("#coinname4").attr("value",result.coinname4);
+                $("#coinname5").attr("value",result.coinname5);
+
+                //system
+                $("#bitdskhostname").attr("value",result.hostname);
+                $("#watchdog-dsk").attr("value",result.watchdogtime);
+                $("#fenping").attr("value",result.fenping);
+                $("#flipscreen").attr("value",result.flipscreen);
+
+                //teshu
+                $("#asiccount").attr("value",result.asiccount);
+                $("#asicmodel").attr("value",result.asicmodel);
+                $("#frequency").attr("value",result.frequency);
+                $("#boardVersion").attr("value",result.boardVersion);
+            },
+            error:function(error){
+                console.log(`Error ${error}`)
+            }
+        })
+    }
+    get_sysinfo();
+
+</script>
+</head>
+<body>
+    <table class="table table-dark table-striped" id="bitdskswarmt" cellpadding="0" cellspacing="0" bgcolor="#a1a1a1">
+        <thead>
+            <tr>
+                <th calss="col">Name</th>
+                <th calss="col">Value</th>
+                <th calss="col">Remark</th>
+            </tr>
+        </thead>
+        <tbody id="bitdsk-tbody" >
+            <tr><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>ssid:</td><td><input type="text" id="bitdsk-wifissid" name="ssid"></td><td>  </td></tr>
+            <tr><td>wifiPass</td><td><input type="text" id="bitdsk-wifiPassword" name="wifiPass"></td><td>  </td></tr>
+            <tr><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>stratumURL</td><td><input type="text" id="bitdsk-poolurl" name="stratumURL"></td><td>  </td></tr>
+            <tr><td>stratumPort</td><td><input type="number" id="bitdsk-poolport" name="stratumPort"></td><td>  </td></tr>
+            <tr><td>stratumUser</td><td><input type="text" id="bitdsk-pooluser" name="stratumUser"></td><td>  </td></tr>
+            <tr><td>stratumPassword</td><td><input type="text" id="bitdsk-poolpassword" name="stratumPassword"></td><td>  </td></tr>
+            <tr><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>staticipopen</td><td><input type="number" id="bitdsk-enstaticip" name="staticipopen"></td><td>0:close  1:open</td></tr>
+            <tr><td>staticip</td><td><input type="text" id="staticip-bitdsk" name="staticip"></td><td>  </td></tr>
+            <tr><td>staticnetmask</td><td><input type="text" id="netmask-bitdsk" name="staticnetmask"></td><td>  </td></tr>
+            <tr><td>staticopengw</td><td><input type="text" id="gatewaybitdsk" name="staticopengw"></td><td>  </td></tr>
+            <tr><td>dnsmain</td><td><input type="text" id="bitdskdnsmain" name="dnsmain"></td><td>  </td></tr>
+            <tr><td>dnsbackup</td><td><input type="text" id="dnsbackup-dsk" name="dnsbackup"></td><td>  </td></tr>
+            <tr><td>dnsfallback</td><td><input type="text" id="dsk-dnsfallback" name="dnsfallback"></td><td>  </td></tr>
+            <tr><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>tianqijiekou</td><td><input type="number" id="winterface" name="tianqijiekou"></td><td>0:disable  1:xinzhi  2:accuweather</td></tr>
+            <tr><td>xinzhimiyao</td><td><input type="text" id="weatherapisecret" name="xinzhimiyao"></td><td>  </td></tr>
+            <tr><td>wendudanwei</td><td><input type="number" id="tinterface" name="wendudanwei"></td><td> 1:C 2:F</td></tr>
+            <tr><td>chengshi</td><td><input type="text" id="bitdskos-city" name="chengshi"></td><td>  </td></tr>
+            <tr><td>jingweidu</td><td><input type="text" id="latitudeandlongitude" name="jingweidu"></td><td>  </td></tr>
+            <tr><td>shiqu</td><td><input type="text" id="timezone-bitdsker" name="shiqu"></td><td>  </td></tr>
+            <tr><td>ntpserver</td><td><input type="text" id="sntpserver" name="ntpserver"></td><td>  </td></tr>
+            <tr><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>mycoinopen</td><td><input type="number" id="enableprice" name="mycoinopen"></td><td>0:disable 1:enable</td></tr>
+            <tr><td>coinname1</td><td><input type="text" id="coinname1" name="coinname1"></td><td>  </td></tr>
+            <tr><td>coinname2</td><td><input type="text" id="coinname2" name="coinname2"></td><td>  </td></tr>
+            <tr><td>coinname3</td><td><input type="text" id="coinname3" name="coinname3"></td><td>  </td></tr>
+            <tr><td>coinname4</td><td><input type="text" id="coinname4" name="coinname4"></td><td>  </td></tr>
+            <tr><td>coinname5</td><td><input type="text" id="coinname5" name="coinname5"></td><td>  </td></tr>
+            <tr><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>hostname</td><td><input type="text" id="bitdskhostname" name="hostname"></td><td>  </td></tr>
+            <tr><td>watchdogtime</td><td><input type="number" id="watchdog-dsk" name="watchdogtime"></td><td>  </td></tr>
+            <tr><td>fenping</td><td><input type="number" id="fenping" name="fenping"></td><td>0:roll 1:main 2:weather 3:price</td></tr>
+            <tr><td>flipscreen</td><td><input type="number" id="flipscreen" name="flipscreen"></td><td>  0 or 1</td></tr>
+            <tr><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>mykey</td><td><input type="text" id="mykey" name="mykey"></td><td>  </td></tr>
+            <tr><td>asiccount</td><td><input type="number" id="asiccount" name="asiccount"></td><td>1</td></tr>
+            <tr><td>asicmodel</td><td><input type="text" id="asicmodel" name="asicmodel"></td><td>BM1397  BM1366  BM1370  BM1368</td></tr>
+            <tr><td>frequency</td><td><input type="number" id="frequency" name="frequency"></td><td>1397:440 1366:465 1370:510 1368:490</td></tr>
+            <tr><td>boardVersion</td><td><input type="text" id="boardVersion" name="boardversion"></td><td>Need reboot</td></tr>
+
+
+        </tbody>
+    </table>
+
+
+
+
+
+    <button onclick="saveall()" class="btn btn-primary btn-lg">SAVE</button>
+
+
+
+    <script>
+        //save
+        function saveall(){
+
+            let json={};
+
+            json.ssid= $("#bitdsk-wifissid").val();
+            json.wifiPass= $("#bitdsk-wifiPassword").val();
+
+            json.stratumURL= $("#bitdsk-poolurl").val();
+            var poolport_z= $("#bitdsk-poolport").val();
+            json.stratumPort= parseInt(poolport_z);
+            json.stratumUser= $("#bitdsk-pooluser").val();
+            json.stratumPassword= $("#bitdsk-poolpassword").val();
+
+            
+            var staticipopen_z = $("#bitdsk-enstaticip").val();
+            json.staticipopen= parseInt(staticipopen_z);
+            json.staticip= $("#staticip-bitdsk").val();
+            json.staticnetmask= $("#netmask-bitdsk").val();
+            json.staticopengw= $("#gatewaybitdsk").val();
+            json.dnsmain= $("#bitdskdnsmain").val();
+            json.dnsbackup= $("#dnsbackup-dsk").val();
+            json.dnsfallback= $("#dsk-dnsfallback").val();
+
+            var tianqijiekou_z = $("#winterface").val();
+            json.tianqijiekou= parseInt(tianqijiekou_z);
+            json.xinzhimiyao= $("#weatherapisecret").val();
+            var wendudanwei_z = $("#tinterface").val();
+            json.wendudanwei= parseInt(wendudanwei_z);
+            json.chengshi= $("#bitdskos-city").val();
+            json.jingweidu= $("#latitudeandlongitude").val();
+            json.shiqu= $("#timezone-bitdsker").val();
+            json.ntpserver= $("#sntpserver").val();
+            
+            var mycoinopen_z=$("#enableprice").val();
+            json.mycoinopen= parseInt(mycoinopen_z);
+            json.coinname1= $("#coinname1").val();
+            json.coinname2= $("#coinname2").val();
+            json.coinname3= $("#coinname3").val();
+            json.coinname4= $("#coinname4").val();
+            json.coinname5= $("#coinname5").val();
+
+            json.hostname= $("#bitdskhostname").val();
+            var watchdogtime_z= $("#watchdog-dsk").val();
+            json.watchdogtime= parseInt(watchdogtime_z);
+            var fenping_z = $("#fenping").val();
+            json.fenping= parseInt(fenping_z);
+            var flipscreen_z = $("#flipscreen").val();
+            json.flipscreen= parseInt(flipscreen_z);
+
+            json.mykey= $("#mykey").val();
+            var asiccount_z = $("#asiccount").val();
+            json.asiccount= parseInt(asiccount_z);
+            json.asicmodel = $("#asicmodel").val();
+            var frequency_z = $("#frequency").val();
+            json.frequency= parseInt(frequency_z);
+            json.boardversion = $("#boardVersion").val();
+            json2 = JSON.stringify(json);
+            console.log(json2);
+            $.ajax({
+                type: "PATCH",
+                url: debugip+"/api/system",
+                contentType: "application/x-www-form-urlencoded",
+                data:json2,
+                processData: false,
+                contentType: false,
+                success: function (res) {
+                    console.log(res);
+                    alert(res);
+                    get_sysinfo();
+                },
+                error:function(error){
+                    console.log(`Error ${error}`);
+                    get_sysinfo();
+                }
+            });
+            
+        };
+
+</script>
+
+
+
+</body>
+
+</html>

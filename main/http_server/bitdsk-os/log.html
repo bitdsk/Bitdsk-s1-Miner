@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html data-bs-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Logs-Bitdsk Miner OS</title>
+	<link href="css/bootstrap.min.css" rel="stylesheet" >
+	<script src="js/bootstrap.bundle.min.js" ></script>
+	<script src="js/jquery.min.js"></script>
+	<style>
+        .reboot-popover {
+            --bs-popover-border-color: var(--bs-primary);
+            --bs-popover-header-bg: var(--bs-primary);
+            --bs-popover-header-color: var(--bs-primary);
+            --bs-popover-body-color:var(--bs-white);
+            --bs-popover-bg: var(--bs-primary);
+            --bs-popover-body-padding-x: 1rem;
+            --bs-popover-body-padding-y: .5rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+	<div class="row">
+		<nav class="navbar bg-body-tertiary">
+			<div class="container-fluid">
+				<span class="navbar-brand mb-0 h1">Bitdsk</span>
+				<span>
+					<a id="hiddenleftmenu">
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+					</svg>
+					</a>
+				</span>
+			</div>
+		  </nav>
+	</div>
+
+	<div class="row" style="margin-top: 35px;">
+		<div class="col-3" id="leftmenu">
+			<h5>MENU</h5>
+			<ul class="navbar-nav" id="list-tab" role="tablist">
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-house-door" viewBox="0 0 16 20">
+					<path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="index.html">DashBoard</a></li>
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-gear" viewBox="0 0 16 20">
+					<path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492M5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0"/>
+					<path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115z"/>
+				  </svg></i><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="setting.html">Setting</a></li>
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-share" viewBox="0 0 16 20">
+					<path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5m-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="group.html">Group</a></li>
+
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-card-checklist" viewBox="0 0 16 20">
+					<path d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2z"/>
+					<path d="M7 5.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0M7 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="log.html">Logs</a></li>
+			</ul>
+			<div class="row" style="margin-top: 35px;">
+				<!-- <div class="col"><button type="button" class="btn btn-danger"><a onclick="Mbitdskrestart()">Reboot</a></button></div> -->
+				<div class="col"><a tabindex="0"  class="btn btn-danger" id="bitdskreboot" onclick="Mbitdskrestart()" role="button" 
+                    data-bs-toggle="popover2" data-bs-trigger="focus" 
+                    data-bs-custom-class="reboot-popover"
+                    
+                    data-bs-content="System will restart shortly.">Reboot</a></div>
+			</div>
+			
+		</div>
+		<div class="col">
+			<div class="row">
+				<div class="col">
+					<input class="form-check-input" type="checkbox" value="" id="check_logs">
+					<label class="form-check-label" for="check_logs">
+					  show Logs
+					</label>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col">
+	
+					<div class="border border-secondary" id="showlogstxt" style="height: 600px; overflow-x:hidden;display: none;">
+						<p>Waiting....</p>
+					</div>
+
+
+				</div>
+			</div>
+
+		</div>
+	</div>
+
+</div>
+
+
+</body>
+</html>
+
+<script type="text/javascript">
+	var debugip="http://192.168.0.176";
+	$("#check_logs").click(function(){
+		// var wsserver="ws://"+window.location.hostname+"/api/ws";
+		var wsserver="ws://192.168.0.176/api/ws";
+		var ws;
+		var timeConnect = 0;
+	
+		var reg= new RegExp("\\[0;32m","g");
+		var reg2= new RegExp("\\[0m","g");
+		var reg3= new RegExp("\\[0;33m","g");
+		var reg4= new RegExp("\\[0;31m","g");
+		
+		var supportsWebSockets = 'WebSocket' in window || 'MozWebSocket' in window;
+		if($("#check_logs").is(':checked') == true){
+			if (supportsWebSockets) {
+				$("#showlogstxt").css("display", "block");
+	
+				webSocketInit(wsserver);
+				function webSocketInit(service) {
+					ws = new WebSocket(wsserver);
+					ws.onopen = function(){
+						console.log("websocket open success");
+						ws.send("hello bitdsk"); 
+					};
+					ws.onmessage = function(e){
+						var need_txt=e.data;
+						console.log(need_txt);
+						if($("#showlogstxt").text().length > 8000){
+							$("#showlogstxt").text("");
+						}
+						// console.log($("#showlogstxt").text().length);
+						need_txt=need_txt.trim();
+						need_txt = need_txt.replace(//ig, "");
+						need_txt=need_txt.replace(reg, '');
+						need_txt=need_txt.replace(reg2, '');
+						need_txt=need_txt.replace(reg3, '');
+						need_txt=need_txt.replace(reg4, '');
+						if(need_txt.toString().indexOf('httpd_txrx') == -1){
+							if(need_txt.toString().indexOf('httpd_ws') == -1){
+								if(need_txt.charAt(0)=="I"){
+									$("#showlogstxt").append("<br/><font color='green'>"+need_txt+"</font>");
+								}else if(need_txt.charAt(0)=="W"){
+									$("#showlogstxt").append("<br/><font color='yellow'>"+need_txt+"</font>");
+								}else if(need_txt.charAt(0)=="E"){
+									$("#showlogstxt").append("<br/><font color='red'>"+need_txt+"</font>");
+								}else{
+									$("#showlogstxt").append("<br/>"+need_txt);
+								}
+						
+							$("#showlogstxt").scrollTop($("#showlogstxt").prop("scrollHeight"));
+							}
+						}
+					};
+					ws.onclose = function(e){
+						console.log("websocket close");
+						reconnect(wsserver);
+					};
+					ws.onerror = function(e){
+						console.log("websocket error"+e);
+					};
+					
+				}
+	
+				function reconnect(service) {
+					// lockReconnect加锁，防止onclose、onerror两次重连
+					timeConnect++;
+					// 进行重连
+					setTimeout(function () {
+						webSocketInit(service);
+					}, 1000);
+	
+				}
+			}else{
+					alert("Your browser does not support WebSocket!");
+			}
+		}else{
+			//close socket
+			$("#showlogstxt").css("display", "none");
+			ws.close();
+		}
+	
+	});
+
+	const exampleE2 = document.getElementById('bitdskreboot');
+    const popover2 = new bootstrap.Popover(exampleE2);
+
+	function Mbitdskrestart(){
+		const Url=debugip+'/api/system/restart';
+		$.ajax({
+			url:Url,
+			type:"POST", //or POST
+			// data:data, //if the type is POST
+			//dataType:JSON, // or HTML,XML,TXT,jsonp
+			success:function(result){
+				console.log(result);
+				// alert(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`);
+			}
+		});
+		// alert("System will restart shortly.");
+	}
+
+
+	$(function () {
+
+		//hidden div
+		$(document).ready(function() {
+			let manualOverridden = false; // 标记是否手动干预
+			let previousWidth = $(window).width(); // 记录上一次窗口宽度
+
+
+			// 自动调整函数
+			function autoToggleDiv() {
+				if (!manualOverridden) {
+					if ($(window).width() <= 768) {
+						$("#leftmenu").hide();
+					} else {
+						$("#leftmenu").show();
+					}
+				}
+			}
+			// 初始化执行
+			autoToggleDiv();
+
+			// 窗口大小变化监听
+			$(window).on('resize', function() {
+				const currentWidth = $(window).width();
+				// 判断是否跨越阈值（768px）
+				if (
+					(currentWidth > 768 && previousWidth <= 768) ||
+					(currentWidth <= 768 && previousWidth > 768)
+				) {
+					manualOverridden = false; // 重置手动标记
+				}
+				previousWidth = currentWidth; // 更新记录值
+				autoToggleDiv(); // 执行自动调整
+			});
+			// 按钮点击事件
+				$('#hiddenleftmenu').click(function() {
+				$('#leftmenu').toggle(); // 切换显示状态
+				manualOverridden = true; // 标记为手动干预
+			});
+		});
+});
+
+</script>

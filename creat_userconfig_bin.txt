@@ -1,0 +1,1 @@
+python $IDF_PATH/components/nvs_flash/nvs_partition_generator/nvs_partition_gen.py generate config.cvs my_cvs_s1.bin 0x10000 --version 2

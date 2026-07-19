@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html data-bs-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+	<title>Setting-Bitdsk Miner OS</title>
+	<link href="css/bootstrap.min.css" rel="stylesheet" >
+	<script src="js/bootstrap.bundle.min.js" ></script>
+	<script src="js/jquery.min.js"></script>
+    <style>
+        .reboot-popover {
+            --bs-popover-border-color: var(--bs-primary);
+            --bs-popover-header-bg: var(--bs-primary);
+            --bs-popover-header-color: var(--bs-primary);
+            --bs-popover-body-color:var(--bs-white);
+            --bs-popover-bg: var(--bs-primary);
+            --bs-popover-body-padding-x: 1rem;
+            --bs-popover-body-padding-y: .5rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+	<div class="row">
+		<nav class="navbar bg-body-tertiary">
+			<div class="container-fluid">
+				<span class="navbar-brand mb-0 h1">Bitdsk</span>
+				<span>
+					<a id="hiddenleftmenu">
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+					</svg>
+					</a>
+				</span>
+			</div>
+		  </nav>
+	</div>
+
+	<div class="row" style="margin-top: 35px;">
+		<div class="col-3" id="leftmenu">
+			<h5>MENU</h5>
+			<ul class="navbar-nav" id="list-tab" role="tablist" >
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-house-door" viewBox="0 0 16 20">
+					<path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="index.html">DashBoard</a></li>
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-gear" viewBox="0 0 16 20">
+					<path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492M5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0"/>
+					<path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115z"/>
+				  </svg></i><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="setting.html">Setting</a></li>
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-share" viewBox="0 0 16 20">
+					<path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5m-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="group.html">Group</a></li>
+
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-card-checklist" viewBox="0 0 16 20">
+					<path d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2z"/>
+					<path d="M7 5.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0M7 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="log.html">Logs</a></li>
+			</ul>
+			<div class="row" style="margin-top: 35px;">
+				<div class="col"><a tabindex="0"  class="btn btn-danger" id="bitdskreboot" onclick="Mbitdskrestart()" role="button" 
+                    data-bs-toggle="popover2" data-bs-trigger="focus" 
+                    data-bs-custom-class="reboot-popover"
+                    
+                    data-bs-content="System will restart shortly.">Reboot</a></div>
+				
+			</div>
+			
+		</div>
+		<div class="col">
+            <h2>Settings</h2>
+			<div class="row" style="margin-top: 15px;" id="settingall">
+                <form>
+                <nav>
+                    <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                        <button class="nav-link active" id="nav-wifi-tab" data-bs-toggle="tab" data-bs-target="#nav-wifi" type="button" role="tab" aria-controls="nav-wifi" aria-selected="true">Wifi</button>
+                        <button class="nav-link" id="nav-pool-tab" data-bs-toggle="tab" data-bs-target="#nav-pool" type="button" role="tab" aria-controls="nav-pool" aria-selected="false">Pool</button>
+                        <button class="nav-link" id="nav-staticip-tab" data-bs-toggle="tab" data-bs-target="#nav-staticip" type="button" role="tab" aria-controls="nav-staticip" aria-selected="false">Static IP</button>
+
+                        <button class="nav-link" id="nav-weathertime-tab" data-bs-toggle="tab" data-bs-target="#nav-weathertime" type="button" role="tab" aria-controls="nav-weathertime" aria-selected="false">Weather & Time</button>
+                        <button class="nav-link" id="nav-coinprice-tab" data-bs-toggle="tab" data-bs-target="#nav-coinprice" type="button" role="tab" aria-controls="nav-coinprice" aria-selected="false">Coin Price</button>
+                        <button class="nav-link" id="nav-fan-tab" data-bs-toggle="tab" data-bs-target="#nav-fan" type="button" role="tab" aria-controls="nav-fan" aria-selected="false">Fan</button>
+                        <button class="nav-link" id="nav-system-tab" data-bs-toggle="tab" data-bs-target="#nav-system" type="button" role="tab" aria-controls="nav-system" aria-selected="false">System</button>
+                    </div>
+                </nav>
+                <div class="tab-content" id="nav-tabContent" style="margin-top: 15px;">
+                    <div class="tab-pane fade show active" id="nav-wifi" role="tabpanel" aria-labelledby="nav-wifi-tab">
+
+                        <!-- wifi ssid start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">WiFi SSID</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdsk-wifissid" class="form-control" onblur="this.value=this.value.trim()">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Case sensitive.No more than 10 letters in length.Do not include '-' , '_' and Special character.
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- wifi ssid end -->
+                        <!-- wifi password start-->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">WiFi Password</label>
+                            </div>
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdsk-wifiPassword" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Case sensitive.Plain text passwords can reduce the occurrence of errors (tentative updaten).
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <!-- wifi passwrod end -->
+
+                    </div>
+                    <div class="tab-pane fade" id="nav-pool" role="tabpanel" aria-labelledby="nav-pool-tab">
+                        <!-- pool url start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool URL</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdsk-poolurl" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Do not include 'stratum+tcp://' and ports.
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- pool url end -->
+                        <!-- pool port start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool Port</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="number" id="bitdsk-poolport" class="form-control" >
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- pool port end -->
+                        <!-- pool user start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool User</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdsk-pooluser" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- pool user end -->
+                        <!-- pool passwd start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool Password</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdsk-poolpassword" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- pool passwd end -->
+
+                    </div>
+                    <div class="tab-pane fade" id="nav-staticip" role="tabpanel" aria-labelledby="nav-staticip-tab">
+                        <!-- enable static start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Enable Static IP</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input class="form-check-input" type="checkbox" value="" id="bitdsk-enstaticip">
+                                        <label class="form-check-label" for="bitdsk-enstaticip">
+                                          Enable
+                                        </label>
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- enable static end -->
+                        <!-- staticip start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Static IP</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="staticip-bitdsk" class="form-control" onkeyup="this.value=this.value.replace(/[^\d|.|x]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- static ip end -->
+                        <!-- netmask start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">NetMask</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="netmask-bitdsk" class="form-control" onkeyup="this.value=this.value.replace(/[^\d|.|x]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- netmask end -->
+                        <!-- gateway start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">GateWay</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="gatewaybitdsk" class="form-control" onkeyup="this.value=this.value.replace(/[^\d|.|x]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- gateway end -->
+                        <!-- dns main start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">DNS Main</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdskdnsmain" class="form-control" onkeyup="this.value=this.value.replace(/[^\d|.|x]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- dns main end -->
+                        <!-- dns back start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">DNS Backup</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="dnsbackup-dsk" class="form-control" onkeyup="this.value=this.value.replace(/[^\d|.|x]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- dns back end -->
+                        <!-- dns fallback start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">DNS Fallback</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="dsk-dnsfallback" class="form-control" onkeyup="this.value=this.value.replace(/[^\d|.|x]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- dns fallback end -->
+
+                    </div>
+                    <div class="tab-pane fade" id="nav-weathertime" role="tabpanel" aria-labelledby="nav-weathertime-tab">
+                        <!-- Weather API start -->  
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Weather API</label>
+                            </div>
+
+                            <div class="col-10">
+                                <!-- <div class="row">
+                                    <div class="col-6">
+
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="Weatherinterfaceoptions" id="winterfaceradio1" value="1">
+                                            <label class="form-check-label" for="winterfaceradio1">XinZhi</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="Weatherinterfaceoptions" id="winterfaceradio2" value="2">
+                                            <label class="form-check-label" for="winterfaceradio2">Accuweather</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="Weatherinterfaceoptions" id="winterfaceradio3" value="0" checked>
+                                            <label class="form-check-label" for="winterfaceradio3">Disabled</label>
+                                        </div>
+  
+                                    </div>
+                                </div> -->
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            You will need an OpenWeatherMap API key. You can apply for one at "openweathermap.org"
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Weather API end -->         
+                        <!-- Weather API Secret start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">API Secret</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="weatherapisecret" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Weather API Secret end -->
+                        <!-- Temperature Template start   //0   1:C   2:F  -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Temperature Template</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <!-- start -->
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="temperaturetemplateoptions" id="tinterfaceradio1" value="1" checked>
+                                            <label class="form-check-label" for="tinterfaceradio1">℃</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="temperaturetemplateoptions" id="tinterfaceradio2" value="2">
+                                            <label class="form-check-label" for="tinterfaceradio2">℉</label>
+                                        </div>
+                                        <!-- end -->
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Temperature Template end -->
+                        <!-- City start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">City</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdskos-city" class="form-control" onkeyup="this.value=this.value.replace(/[^\w,.\s]/g,'')" placeholder="eg: San Francisco,US">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            eg:"london,GB" "New York,NY,US".
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- City end -->
+                        <!-- Latitude and longitude start -->
+
+                        <!-- <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Latitude and longitude</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="latitudeandlongitude" class="form-control" onkeyup="this.value=this.value.replace(/[^\d|.|,]/g,'')">
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Accuweather interface cannot be empty here. Please open google map to get it.( https://www.google.com/maps/ )
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div> -->
+
+
+                        <!-- Latitude and longitude end -->
+                        <hr>
+                        <!-- Time Zone start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Time Zone</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="timezone-bitdsker" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            China Time is set to:CST-8 (format: https://www.gnu.org/software/libc/manual/html_node/TZ-Variable.html)
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Time Zone end -->
+                        <!-- SNTP Server start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">SNTP Server</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="sntpserver" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Time server. format:[Country].pool.ntp.org (eg:cn.pool.ntp.org / de.pool.ntp.org)
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- SNTP Server end -->
+                    </div>
+
+
+                    <div class="tab-pane fade" id="nav-coinprice" role="tabpanel" aria-labelledby="nav-coinprice-tab">
+                        <!-- Enable Monitor Price start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Price chart added to polling screen</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input class="form-check-input" type="checkbox" value="" id="enableprice">
+                                        <label class="form-check-label" for="enableprice">
+                                          Enable
+                                        </label>
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            The price from binance. Please confirm that you can access binance normally.
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Enable Monitor Price end -->
+                        <!-- coinname1 start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Coin Name1</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="coinname1" class="form-control" onkeyup="this.value=this.value.replace(/[^A-Z0-9]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            capital letter. eg: BTC \ ETH \ BNB
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- coinname1 end -->
+                        <!-- coinname2 start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Coin Name2</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="coinname2" class="form-control"  onkeyup="this.value=this.value.replace(/[^A-Z0-9]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            capital letter. eg: BTC \ ETH \ BNB
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- coinname2 end -->
+                        <!-- coinname3 start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Coin Name3</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="coinname3" class="form-control"  onkeyup="this.value=this.value.replace(/[^A-Z0-9]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            capital letter. eg: BTC \ ETH \ BNB
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- coinname3 end -->
+                        <!-- coinname4 start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Coin Name4</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="coinname4" class="form-control"  onkeyup="this.value=this.value.replace(/[^A-Z0-9]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            capital letter. eg: BTC \ ETH \ BNB
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- coinname4 end -->
+                        <!-- coinname5 start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Coin Name5</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="coinname5" class="form-control"  onkeyup="this.value=this.value.replace(/[^A-Z0-9]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            capital letter. eg: BTC \ ETH \ BNB
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- coinname5 end -->
+
+                    </div>
+
+                    <div class="tab-pane fade" id="nav-fan" role="tabpanel" aria-labelledby="nav-fan-tab">
+                        <!-- default fan speed start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Fan Speed</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="number" id="defaultfanspeed" class="form-control" onkeyup="this.value=this.value.replace(/[^0-9]/g,'')">%
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Default Fan Speed 0~100% 
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- default fan speed start -->
+
+                        <!-- Enable dtfan start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Enable PWM</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input class="form-check-input" type="checkbox" value="" id="fanpwmenable">
+                                        <label class="form-check-label" for="fanpwmenable">
+                                          Enable
+                                        </label>
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Enable PWM , Atuo Fan Speed.
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Enable dtfan end -->
+
+                    </div>
+
+                    <div class="tab-pane fade" id="nav-system" role="tabpanel" aria-labelledby="nav-system-tab">
+                        <!-- hostname start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Host Name</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="text" id="bitdskhostname" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Hostname
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- hostname end -->
+                        <!-- watchdog start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Watchdog</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="number" id="watchdog-dsk" class="form-control" >
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Automatic restart was no submit.(minute)."0" is not enabled. min:15
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- watchdog end -->
+                        <!-- frequency start -->
+                        <!-- <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Frequency</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="number" id="frequency-dsk" class="form-control" >
+                                    </div>
+
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Changing this option is dangerous, please refer to the documentation: <a href="https://www.bitdsk.org/archives/717" target="_blank">link</a>
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div> -->
+                        <!-- frequency end -->
+                         <!-- Split Screen start -->  
+                         <div class="row align-items-center" style="margin-top: 15px;" id="dsksplitt">
+                            <div class="col-2">
+                              <label class="col-form-label">Split Screen</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-10">
+                                        <!--  start -->
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="splitscreen" id="split0" value="0" checked>
+                                            <label class="form-check-label" for="split0">0(Roll)</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="splitscreen" id="split1" value="1">
+                                            <label class="form-check-label" for="split1">1(Main Screen)</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="splitscreen" id="split2" value="2">
+                                            <label class="form-check-label" for="split2">2(Weather Screen)</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="splitscreen" id="split3" value="3">
+                                            <label class="form-check-label" for="split3">3(Price TOP)</label>
+                                        </div>
+                                       <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="splitscreen" id="split4" value="4">
+                                            <label class="form-check-label" for="split3">4(All Price)</label>
+                                        </div>
+                                        <!--  end -->
+                                    </div>
+                                    <!-- <div class="col-2"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Fixed screen display.
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Split Screen end -->  
+                        <!-- Flipscreen start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Flipscreen</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input class="form-check-input" type="checkbox" value="" id="flipscreen">
+                                        <label class="form-check-label" for="flipscreen">
+                                            Change the screen display orientation.
+                                        </label>
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        <!-- Flipscreen end -->
+
+
+                        <!-- screenLD start -->
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Screen Light</label>
+                            </div>
+
+                            <div class="col-10">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <input type="number" id="screenld" class="form-control" >
+                                    </div>
+                                    <div class="col-3">
+                                        <button type="button" class="btn btn-primary" onclick="applyBrightness()">Apply</button>
+                                    </div>
+                                    <!-- <div class="col-7"></div> -->
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <span class="form-text">
+                                            Screen brightness adjustment, effective value: 0-100
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+
+                        <!-- screenLD end -->
+
+
+
+                    </div>
+                </div>
+                </form>
+            </div>
+
+            <hr style="margin-top: 15px;">
+
+            <!-- SAVE button -->
+            <div class="row" style="margin-top: 15px;">
+                <div class="col-10">
+                    <style>
+                        .save-popover {
+                            --bs-popover-border-color: var(--bs-primary);
+                            --bs-popover-header-bg: var(--bs-primary);
+                            --bs-popover-header-color: var(--bs-primary);
+                            --bs-popover-body-color:var(--bs-white);
+                            --bs-popover-bg: var(--bs-primary);
+                            --bs-popover-body-padding-x: 1rem;
+                            --bs-popover-body-padding-y: .5rem;
+                        }
+                    </style>
+                    <!-- <button type="button" class="btn btn-primary" id="bitdsksave">SAVE</button> -->
+                    <a id="bitdsksave" tabindex="0" class="btn btn-primary" role="button" 
+                        data-bs-toggle="popover" data-bs-trigger="focus" 
+                        data-bs-custom-class="save-popover"
+                        
+                        data-bs-content="Save is OK">SAVE</a>
+
+                    &nbsp;&nbsp;You must restart this device after saving for changes to take effect.
+                </div>
+                <div class="col"></div>
+            </div>
+
+
+		</div>
+	</div>
+
+
+</div>
+
+</body>
+</html>
+<script>
+    var debugip="http://192.168.0.176";
+    function get_sysinfo(){
+        
+        
+        const Url=debugip+'/api/system/info';
+        $.ajax({
+            url:Url,
+            type:"GET", //or POST
+            // data:data, //if the type is POST
+            //dataType:JSON, // or HTML,XML,TXT,jsonp
+            success:function(result){
+                //wifi
+                $("#bitdsk-wifissid").attr("value",result.ssid);
+                $("#bitdsk-wifiPassword").attr("value",result.wifiPass);
+
+                //pool
+                $("#bitdsk-poolurl").attr("value",result.stratumURL);
+                $("#bitdsk-poolport").attr("value",result.stratumPort);
+
+                $("#bitdsk-pooluser").attr("value",result.stratumUser);
+                $("#bitdsk-poolpassword").attr("value",result.stratumPassword);
+
+                //staticip
+                if(result.staticipopen==0){
+                    $("#bitdsk-enstaticip").attr("checked",false);
+                }else{
+                    $("#bitdsk-enstaticip").attr("checked",true);
+                }
+                $("#staticip-bitdsk").attr("value",result.staticip);
+                $("#netmask-bitdsk").attr("value",result.staticnetmask);
+                $("#gatewaybitdsk").attr("value",result.staticopengw);
+                $("#bitdskdnsmain").attr("value",result.dnsmain);
+                $("#dnsbackup-dsk").attr("value",result.dnsbackup);
+                $("#dsk-dnsfallback").attr("value",result.dnsfallback);
+
+                //weatherTime
+                if(result.tianqijiekou==0){
+                    $("#winterfaceradio3").attr('checked',true);
+                    $("#winterfaceradio1").attr('checked',false);
+                    $("#winterfaceradio2").attr('checked',false);
+                }else if(result.tianqijiekou==1){
+                    $("#winterfaceradio1").attr('checked',true);
+                    $("#winterfaceradio2").attr('checked',false);
+                    $("#winterfaceradio3").attr('checked',false);
+                }else if(result.tianqijiekou==2){
+                    $("#winterfaceradio2").attr('checked',true);
+                    $("#winterfaceradio1").attr('checked',false);
+                    $("#winterfaceradio3").attr('checked',false);
+                }else{
+                    $("#winterfaceradio3").attr('checked',true);
+                    $("#winterfaceradio1").attr('checked',false);
+                    $("#winterfaceradio2").attr('checked',false);
+                }
+                $("#weatherapisecret").attr("value",result.xinzhimiyao);
+                if(result.wendudanwei==1){
+                    $("#tinterfaceradio1").attr('checked',true);
+                    $("#tinterfaceradio2").attr('checked',false);
+                }else if(result.wendudanwei==2){
+                    $("#tinterfaceradio1").attr('checked',false);
+                    $("#tinterfaceradio2").attr('checked',true);
+                }else{
+                    $("#tinterfaceradio1").attr('checked',true);
+                    $("#tinterfaceradio2").attr('checked',false);          
+                }
+                $("#bitdskos-city").attr("value",result.chengshi);
+                $("#latitudeandlongitude").attr("value",result.jingweidu);
+                $("#timezone-bitdsker").attr("value",result.shiqu);
+                $("#sntpserver").attr("value",result.ntpserver);
+
+                //coin price
+                if(result.mycoinopen==0){
+                    $("#enableprice").attr("checked",false);
+                }else{
+                    $("#enableprice").attr("checked",true);
+                }
+                $("#coinname1").attr("value",result.coinname1);
+                $("#coinname2").attr("value",result.coinname2);
+                $("#coinname3").attr("value",result.coinname3);
+                $("#coinname4").attr("value",result.coinname4);
+                $("#coinname5").attr("value",result.coinname5);
+
+                //fan
+                if(result.fanpwmauto==0){
+                    $("#fanpwmenable").attr("checked",false);
+                }else{
+                    $("#fanpwmenable").attr("checked",true);
+                }
+                $("#defaultfanspeed").attr("value",result.defaultfanspeed);
+
+
+                //system
+                $("#bitdskhostname").attr("value",result.hostname);
+                $("#watchdog-dsk").attr("value",result.watchdogtime);
+                $("#frequency-dsk").attr("value",result.frequency);
+                if(result.fenping==0){
+                    $("#split0").attr('checked',true);
+                    $("#split1").attr('checked',false);
+                    $("#split2").attr('checked',false);
+                    $("#split3").attr('checked',false);
+                }else if(result.fenping==1){
+                    $("#split0").attr('checked',false);
+                    $("#split1").attr('checked',true);
+                    $("#split2").attr('checked',false);
+                    $("#split3").attr('checked',false);
+                }else if(result.fenping==2){
+                    $("#split0").attr('checked',false);
+                    $("#split1").attr('checked',false);
+                    $("#split2").attr('checked',true);
+                    $("#split3").attr('checked',false);
+                }else if(result.fenping==3){
+                    $("#split0").attr('checked',false);
+                    $("#split1").attr('checked',false);
+                    $("#split2").attr('checked',false);
+                    $("#split3").attr('checked',true);
+                }else{
+                    $("#split0").attr('checked',true);
+                    $("#split1").attr('checked',false);
+                    $("#split2").attr('checked',false);
+                    $("#split3").attr('checked',false);
+                }
+                if(result.flipscreen==0){
+                    $("#flipscreen").attr("checked",false);
+                }else{
+                    $("#flipscreen").attr("checked",true);
+                }
+
+                //screen_type
+                if(result.screen_type==0){
+                    $("#nav-weathertime-tab").css("display", "none");
+                    $("#nav-coinprice-tab").css("display", "none");
+                    $("#dsksplitt").css("display", "none");
+                }
+                if(result.isfan==0){
+                    $("#nav-fan-tab").css("display", "none");
+                }
+                $("#screenld").attr("value",result.screenld);
+
+                //解除隐藏
+                $("#settingall").show();
+                $("#bitdsksave").show();
+
+
+            },
+            error:function(error){
+                console.log(`Error ${error}`);
+            }
+        });
+
+    }
+    get_sysinfo();
+
+    //save
+    $("#bitdsksave").click(function(){
+
+        let json={};
+
+        json.ssid= $("#bitdsk-wifissid").val();
+        json.wifiPass= $("#bitdsk-wifiPassword").val();
+
+        json.stratumURL= $("#bitdsk-poolurl").val();
+        var stratumPort_z= $("#bitdsk-poolport").val();
+        json.stratumPort= parseInt(stratumPort_z);
+        json.stratumUser= $("#bitdsk-pooluser").val();
+        json.stratumPassword= $("#bitdsk-poolpassword").val();
+
+        
+        if($("#bitdsk-enstaticip").is(':checked') == true){
+            json.staticipopen = 1;
+        }else{
+            json.staticipopen = 0;
+        }
+        json.staticip= $("#staticip-bitdsk").val();
+        json.staticnetmask= $("#netmask-bitdsk").val();
+        json.staticopengw= $("#gatewaybitdsk").val();
+        json.dnsmain= $("#bitdskdnsmain").val();
+        json.dnsbackup= $("#dnsbackup-dsk").val();
+        json.dnsfallback= $("#dsk-dnsfallback").val();
+
+        if($("#winterfaceradio1").is(':checked') == true){
+            json.tianqijiekou = 1;
+        }else if($("#winterfaceradio2").is(':checked') == true){
+            json.tianqijiekou = 2;
+        }else{
+            json.tianqijiekou = 0;
+        }
+        json.xinzhimiyao= $("#weatherapisecret").val();
+        if($("#tinterfaceradio1").is(':checked') == true){
+            json.wendudanwei = 1;
+        }else{
+            json.wendudanwei = 2;
+        }
+        json.chengshi= $("#bitdskos-city").val();
+        json.jingweidu= $("#latitudeandlongitude").val();
+        json.shiqu= $("#timezone-bitdsker").val();
+        json.ntpserver= $("#sntpserver").val();
+        
+        if($("#enableprice").is(':checked') == true){
+            json.mycoinopen = 1;
+        }else{
+            json.mycoinopen = 0;
+        }
+        json.coinname1= $("#coinname1").val();
+        json.coinname2= $("#coinname2").val();
+        json.coinname3= $("#coinname3").val();
+        json.coinname4= $("#coinname4").val();
+        json.coinname5= $("#coinname5").val();
+
+
+        if($("#fanpwmenable").is(':checked') == true){
+            json.fanpwmenable = 1;
+        }else{
+            json.fanpwmenable = 0;
+        }
+        var defaultfanspeed_z= $("#defaultfanspeed").val();
+        json.defaultfanspeed= parseInt(defaultfanspeed_z);
+
+
+        json.hostname= $("#bitdskhostname").val();
+        var watchdogtime_z= $("#watchdog-dsk").val();
+        json.watchdogtime= parseInt(watchdogtime_z);
+        var frequency_z= $("#frequency-dsk").val();
+        json.frequency= parseInt(frequency_z);
+
+        if($("#split3").is(':checked') == true){
+            json.fenping = 3;
+        }else if($("#split2").is(':checked') == true){
+            json.fenping = 2;
+        }else if($("#split1").is(':checked') == true){
+            json.fenping = 1;
+        }else{
+            json.fenping = 0;
+        }
+        if($("#flipscreen").is(':checked') == true){
+            json.flipscreen = 1;
+        }else{
+            json.flipscreen = 0;
+        }
+
+        var screenld_z= $("#screenld").val();
+        json.screenld= parseInt(screenld_z);
+
+        json2 = JSON.stringify(json);
+        // console.log(json);
+
+        // var str = $.param(json);
+        // console.log(str);
+        $.ajax({
+            type: "PATCH",
+            url: debugip+"/api/system",
+            contentType: "application/x-www-form-urlencoded",
+            data:json2,
+            processData: false,
+            contentType: false,
+            success: function (res) {
+                console.log(res);
+                // if (res.status=='ok') {
+                //     console.log('setiing is ok');
+                // } else {
+                //     console.log('setiing error');
+                // }
+                get_sysinfo();
+            },
+            error:function(error){
+                console.log(`Error ${error}`);
+                get_sysinfo();
+            }
+        });
+        
+
+    });
+
+    const exampleEl = document.getElementById('bitdsksave');
+    const popover = new bootstrap.Popover(exampleEl);
+
+    const exampleE2 = document.getElementById('bitdskreboot');
+    const popover2 = new bootstrap.Popover(exampleE2);
+
+	function Mbitdskrestart(){
+		const Url=debugip+'/api/system/restart';
+		$.ajax({
+			url:Url,
+			type:"POST", //or POST
+			// data:data, //if the type is POST
+			//dataType:JSON, // or HTML,XML,TXT,jsonp
+			success:function(result){
+				console.log(result);
+				// alert(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`);
+			}
+		});
+        // alert("System will restart shortly.");
+	}
+
+
+
+	$(function () {
+        $("#settingall").hide();
+        $("#bitdsksave").hide();
+
+		//hidden div
+        $(document).ready(function() {
+			let manualOverridden = false; // 标记是否手动干预
+			let previousWidth = $(window).width(); // 记录上一次窗口宽度
+
+
+            // 自动调整函数
+            function autoToggleDiv() {
+                if (!manualOverridden) {
+                    if ($(window).width() <= 768) {
+                        $("#leftmenu").hide();
+                    } else {
+                        $("#leftmenu").show();
+                    }
+                }
+            }
+            // 初始化执行
+            autoToggleDiv();
+
+            // 窗口大小变化监听
+            $(window).on('resize', function() {
+                const currentWidth = $(window).width();
+                // 判断是否跨越阈值（768px）
+                if (
+                    (currentWidth > 768 && previousWidth <= 768) ||
+                    (currentWidth <= 768 && previousWidth > 768)
+                ) {
+                    manualOverridden = false; // 重置手动标记
+                }
+                previousWidth = currentWidth; // 更新记录值
+                autoToggleDiv(); // 执行自动调整
+            });
+			// 按钮点击事件
+				$('#hiddenleftmenu').click(function() {
+                $('#leftmenu').toggle(); // 切换显示状态
+                manualOverridden = true; // 标记为手动干预
+            });
+        });
+	});
+
+function applyBrightness() {
+    const brightnessInput = document.getElementById('screenld').value;
+    const brightness = parseInt(brightnessInput); // 强制转为整数
+
+    if (isNaN(brightness) || brightness < 0 || brightness > 100) {
+        alert("Please enter a value between 0 and 100");
+        return;
+    }
+
+    // 这里的 brightness 必须是数字类型，不能带引号
+    const jsonData = JSON.stringify({ "brightness": brightness });
+
+    $.ajax({
+        type: "POST",
+        url: debugip + "/api/set_brightness",
+        contentType: "application/json; charset=utf-8", // 明确指定格式
+        data: jsonData,
+        dataType: "json", // 预期返回格式
+        success: function(res) {
+            console.log("Apply success");
+        },
+        error: function(xhr) {
+            // 如果后端返回了 "OK" (纯文本) 而不是 JSON，可能会跳到 error
+            if(xhr.status == 200) {
+                console.log("Apply success (status 200)");
+            } else {
+                console.log("Error status: " + xhr.status);
+            }
+        }
+    });
+}
+</script>

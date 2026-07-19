@@ -1,12 +1,35 @@
-CMakeLists.txt.user
-CMakeCache.txt
-CMakeFiles
-CMakeScripts
-Testing
-Makefile
-cmake_install.cmake
-install_manifest.txt
-compile_commands.json
-CTestTestfile.cmake
-_deps
-CMakeUserPresets.json
+# Configuration files
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Production folder
+build/
+**/build/
+!build/config
+build/config/*
+!build/config/kconfig_menus.json
+!build/config/sdkconfig.json
+build/*
+
+# Test folder
+test/build/*
+
+# HTML documentation
+html_doc/
+
+components/components/*
+config.bin
+config.cvs
+
+.claude/
+/.claude/
+.claude

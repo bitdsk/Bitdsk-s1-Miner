@@ -1,0 +1,1 @@
+GEN_CSRCS += _bg2_320x240.c _logo_alpha_100x58.c _logo_alpha_188x101.c _Gemini_Generated_Image_dzbpphdzbpphdzbp_320x240.c _logo_alpha_67x43.c

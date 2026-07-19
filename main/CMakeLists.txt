@@ -1,0 +1,58 @@
+idf_component_register(
+SRCS
+    "oled.c"
+    "main.c"
+    "nvs_config.c"
+    "system.c"
+    "work_queue.c"
+    "time_sync.c"
+    "stratum_api.c"
+    "temp.c"
+    "fan.c"
+    "tj_core.c"
+    "crc.c"
+    "serial.c"
+    "mining.c"
+    "utils.c"
+    "connect.c"
+    "global_function.c"
+    "mysha256.c"
+    "resource_manager.c"
+    "cyd_backlight.c"
+    "./tasks/job_lib.S"
+    "./tasks/price_task.c"
+    "./tasks/background_processor.c"
+    "./tasks/stratum_task.c"
+    "./tasks/create_jobs_task.c"
+    "./tasks/job_task.c"
+    "./tasks/https_request.c"
+    "./tasks/watchdog.c"
+    "./http_server/http_server.c"
+    "./tasks/ets_log.c"
+    "./fonts/weather_icon.c"
+
+INCLUDE_DIRS
+    "."
+    "tasks"
+    "http_server"
+    "fonts"
+    "../components/dns_server/include"
+
+EMBED_TXTFILES 
+    "binance_root_ca.pem"
+    "./http_server/bitdsk-os/dist/favicon.ico.gz"
+    "./http_server/bitdsk-os/dist/css/bootstrap.min.css.gz"
+    "./http_server/bitdsk-os/dist/js/bootstrap.bundle.min.js.gz"
+    "./http_server/bitdsk-os/dist/js/echarts.min.js.gz"
+    "./http_server/bitdsk-os/dist/js/jquery.min.js.gz"
+    "./http_server/bitdsk-os/dist/index.html.gz"
+    "./http_server/bitdsk-os/dist/group.html.gz"
+    "./http_server/bitdsk-os/dist/log.html.gz"
+    "./http_server/bitdsk-os/dist/setall.html.gz"
+    "./http_server/bitdsk-os/dist/setting.html.gz"
+    "./http_server/bitdsk-os/dist/upgrade.html.gz"
+    "./http_server/bitdsk-os/dist/wifi_setup.html.gz"
+)
+
+
+set_source_files_properties(job_task.c PROPERTIES COMPILE_FLAGS "-O3 -ffunction-sections -fdata-sections -funroll-loops")

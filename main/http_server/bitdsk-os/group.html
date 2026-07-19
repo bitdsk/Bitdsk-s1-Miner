@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html data-bs-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Group-Bitdsk Miner OS</title>
+	<link href="css/bootstrap.min.css" rel="stylesheet" >
+	<script src="js/bootstrap.bundle.min.js" ></script>
+	<script src="js/jquery.min.js"></script>
+    <style>
+        .reboot-popover {
+            --bs-popover-border-color: var(--bs-primary);
+            --bs-popover-header-bg: var(--bs-primary);
+            --bs-popover-header-color: var(--bs-primary);
+            --bs-popover-body-color:var(--bs-white);
+            --bs-popover-bg: var(--bs-primary);
+            --bs-popover-body-padding-x: 1rem;
+            --bs-popover-body-padding-y: .5rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+	<div class="row">
+		<nav class="navbar bg-body-tertiary">
+			<div class="container-fluid">
+				<span class="navbar-brand mb-0 h1">Bitdsk</span>
+				<span>
+					<a id="hiddenleftmenu">
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+					</svg>
+					</a>
+				</span>
+
+			</div>
+		  </nav>
+	</div>
+
+	<div class="row" style="margin-top: 35px;">
+		<div class="col-3" id="leftmenu">
+			<h5>MENU</h5>
+			<ul class="navbar-nav" id="list-tab" role="tablist">
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-house-door" viewBox="0 0 16 20">
+					<path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="index.html">DashBoard</a></li>
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-gear" viewBox="0 0 16 20">
+					<path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492M5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0"/>
+					<path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115z"/>
+				  </svg></i><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="setting.html">Setting</a></li>
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-share" viewBox="0 0 16 20">
+					<path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5m-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="group.html">Group</a></li>
+
+				<li class="nav-item" style="margin-top: 15px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="20" fill="currentColor" class="bi bi-card-checklist" viewBox="0 0 16 20">
+					<path d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2z"/>
+					<path d="M7 5.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0M7 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0"/>
+				  </svg><a style="margin-left: 5px;color: var(--bs-list-group-color);text-decoration: none;" href="log.html">Logs</a></li>
+			</ul>
+			<div class="row" style="margin-top: 35px;">
+				<!-- <div class="col"><button type="button" class="btn btn-danger"><a onclick="Mbitdskrestart()">Reboot</a></button></div> -->
+				<div class="col"><a tabindex="0"  class="btn btn-danger" id="bitdskreboot" onclick="Mbitdskrestart()" role="button" 
+                    data-bs-toggle="popover2" data-bs-trigger="focus" 
+                    data-bs-custom-class="reboot-popover"
+                    
+                    data-bs-content="System will restart shortly.">Reboot</a></div>
+			</div>
+			
+		</div>
+		<div class="col">
+			<div class="row">
+				<!-- card -->
+				<div class="col">
+					<div class="card">
+						<h5 class="card-header"><i class="bi bi-clipboard2-pulse-fill"></i><span style="margin-left: 5px;">Add Bitdsk Device (30s Auto Refresh)</span></h5>
+						<div class="card-body">
+							<form class="row g-3">
+								<div class="col-auto">
+									<label for="deviceip" class="visually-hidden">Bitdsk Device IP</label>
+									<input type="text" readonly class="form-control-plaintext" id="deviceip" value="Bitdsk Device IP:">
+								</div>
+								<div class="col-auto">
+									<label for="inputdeviceip" class="visually-hidden">IP</label>
+									<input type="text" class="form-control" id="inputdeviceip" value="192.168.1.100">
+								</div>
+								<div class="col-auto">
+									<a role="button" class="btn btn-primary mb-3" id="addbitdskip" onclick="adddevicebitdskip()">ADD</a>
+								</div>
+								<div class="col-2"></div>
+								<div class="col-auto">
+									<a role="button" class="btn btn-danger mb-3" onclick="removeallbitdskip()">Remove All Device</a>
+								</div>
+							  </form>
+						</div>
+					  </div>
+				</div>
+			</div>
+			<div class="row" style="margin-top: 25px;"></div>
+			<div class="row">
+				<div class="col">
+					<!-- start -->
+					<table class="table table-dark table-striped" id="bitdskswarmt">
+						<thead>
+							<tr>
+								<th calss="col">Name</th>
+								<th calss="col">IP</th>
+								<th calss="col">Hash</th>
+								<th calss="col">Uptime</th>
+								<th calss="col">Accepted</th>
+								<th calss="col">Best Share	</th>
+								<th calss="col">Ver</th>
+								<th calss="col">Edit</th>
+								<th calss="col">Reboot</th>
+								<th calss="col">Remove</th>
+							</tr>
+						</thead>
+						<tbody id="bitdsk-swarm-tbody" >
+							<!-- <tr>
+								<td>Bitdsk</td>
+								<td>192.168.0.123</td>
+								<td>600G/s</td>
+								<td>1H.00M.00M</td>
+								<td>1231/12</td>
+								<td>12.3M</td>
+								<td>2.0.0.0</td>
+								<td><button class="btn btn-primary mb-3">Edit</button></td>
+								<td><button class="btn btn-primary mb-3">Reboot</button></td>
+								<td><button class="btn btn-primary mb-3">Remove</button></td>
+							</tr> -->
+
+						</tbody>
+					</table>
+
+					<!-- end -->
+				</div>
+
+
+			</div>
+		</div>
+	</div>
+
+
+
+
+
+
+
+
+</div>
+
+<!-- editModal -->
+<div class="modal fade" id="editModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="editModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h1 class="modal-title fs-5" id="staticBackdropLabel">Modal title</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				<iframe id="editsettiframe" src="" width="100%" height="600 px"></iframe>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+				<!-- <button type="button" class="btn btn-primary">Understood</button> -->
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" id="restartModal" data-bs-keyboard="false" tabindex="-1" aria-labelledby="restartModalLabel" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h1 class="modal-title fs-5" id="staticBackdropLabel">Result</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				Restart is ok
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+				<!-- <button type="button" class="btn btn-primary">Understood</button> -->
+			</div>
+		</div>
+	</div>
+</div>
+
+</body>
+</html>
+<script type="text/javascript">
+	var debugip="http://192.168.0.176";
+	function GetswarmColumnData(columnIndex){
+		var columnData=[];
+		$('#bitdsk-swarm-tbody tr').each(function(){
+			var rowData ={};
+			rowData.ip = $(this).find('td:eq('+columnIndex+')').text();
+			//console.log(rowData);
+			// columnData.push('{"ip":"'+rowData+'"}');
+			columnData.push(rowData);
+		});
+		return columnData;
+	}
+	function bitdskedit(data){
+		console.log(data);
+		$("#staticBackdropLabel").html(data);
+		$("#editsettiframe").attr("src","http://"+data+"/#/settings");
+
+	}
+	function bitdskrestart(data){
+		console.log(data);
+		const Url='http://'+data+'/api/system/restart';
+		$.ajax({
+			url:Url,
+			type:"POST", //or POST
+			// data:data, //if the type is POST
+			//dataType:JSON, // or HTML,XML,TXT,jsonp
+			success:function(result){
+				console.log(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`)
+			}
+		});
+		alert("System will restart shortly.");
+	}
+	function bitdskremove(data){
+		//del swarm tr
+		console.log(data);
+		data.closest('tr').remove();
+
+		//get all swarm ip
+		var columData=GetswarmColumnData(1);
+		columData = JSON.stringify(columData);
+		console.log(columData);
+
+		//update all swarm ip to esp
+		const Url=debugip+'/api/swarm';
+		$.ajax({
+			url:Url,
+			type:"PATCH", //or POST
+			contentType: "application/x-www-form-urlencoded",
+			data:columData,
+			processData: false,
+			contentType: false,
+			success:function(result){
+				console.log(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`)
+			}
+		});
+
+
+	}
+	function adddevicebitdskip(){
+		//get ip for add swarm
+		var addip_str = $("#inputdeviceip").val();
+		console.log(addip_str);
+
+		//add ip to table
+		var tbody=document.getElementById("bitdsk-swarm-tbody");
+		var pt=document.createElement("tr");
+		var nameBox=document.createElement("td");                        
+		nameBox.innerHTML='<td id="bitdskname">waiting..</td>';
+		pt.appendChild(nameBox);
+
+		var ipBox=document.createElement("td");                        
+		ipBox.innerHTML='<td id="bitdskip">'+addip_str+'</td>';
+		pt.appendChild(ipBox);
+
+		var hashrateBox=document.createElement("td");                        
+		hashrateBox.innerHTML='<td id="bitdskhash">waiting..</td>';
+		pt.appendChild(hashrateBox);
+
+		var UptimeBox=document.createElement("td");                        
+		UptimeBox.innerHTML='<td id="bitdskuptime">waiting..</td>';
+		pt.appendChild(UptimeBox);
+
+		var AcceptedBox=document.createElement("td");                        
+		AcceptedBox.innerHTML='<td id="bitdskaccept">waiting..</td>';
+		pt.appendChild(AcceptedBox);
+
+		var bsBox=document.createElement("td");                        
+		bsBox.innerHTML='<td  id="bitdskbs">waiting..</td>';
+		pt.appendChild(bsBox);
+
+		var versionBox=document.createElement("td");                        
+		versionBox.innerHTML='<td id="bitdskversion">waiting..</td>';
+		pt.appendChild(versionBox);
+
+		var editBox=document.createElement("td");                        
+		editBox.innerHTML='<td><a id="bitdskedit" class="btn btn-primary" role="button" data-bs-toggle="modal" data-bs-target="#editModal" type="'+addip_str+'" onclick="bitdskedit(this.type)">Edit</a></td>';
+		pt.appendChild(editBox);
+
+		var restartBox=document.createElement("td");                        
+		restartBox.innerHTML='<td><a id="bitdskrestart" class="btn btn-primary" role="button" data-bs-toggle="modal" data-bs-target="#restartModal" type="'+addip_str+'" onclick="bitdskrestart(this.type)">Restart</a></td>';
+		pt.appendChild(restartBox);
+
+		var RemoveBox=document.createElement("td");                        
+		RemoveBox.innerHTML='<td><a id="bitdskremove" class="btn btn-primary" role="button" type="'+addip_str+'" onclick="bitdskremove(this)">Remove</a></td>';
+		pt.appendChild(RemoveBox);
+		tbody.appendChild(pt);
+
+		//get all swarm ip
+		var columData=GetswarmColumnData(1);
+		columData = JSON.stringify(columData);
+		console.log(columData);
+
+		//update all swarm ip to esp
+		const Url=debugip+'/api/swarm';
+		$.ajax({
+			url:Url,
+			type:"PATCH", //or POST
+			contentType: "application/x-www-form-urlencoded",
+			data:columData,
+			processData: false,
+			contentType: false,
+			success:function(result){
+				console.log(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`);
+			}
+		});
+
+
+	}
+	function removeallbitdskip(){
+		//update NULL swarm ip to esp
+		const Url=debugip+'/api/swarm/alldel';
+		$.ajax({
+			url:Url,
+			type:"GET", //or POST
+			contentType: "application/x-www-form-urlencoded",
+			success:function(result){
+				console.log(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`);
+			}
+		});
+
+
+		$("#bitdsk-swarm-tbody").html("");
+	}
+	function get_swarminfo(){
+		const Url=debugip+'/api/swarm/info';
+		$.ajax({
+			url:Url,
+			type:"GET", //or POST
+			// data:data, //if the type is POST
+			//dataType:JSON, // or HTML,XML,TXT,jsonp
+			success:function(result){
+				console.log(result);
+				
+				var tbody=document.getElementById("bitdsk-swarm-tbody");
+				for(var p=0;p<result.length;p++){
+					var ps=getDataPs(result[p]);
+					tbody.appendChild(ps);
+				}
+				function getDataPs(h){
+					var rip=h.ip;
+
+					var reg= new RegExp("\\.","g");
+					rip=rip.replace(reg, '_');
+					// console.log(rip);
+					var pt=document.createElement("tr");
+
+					var nameBox=document.createElement("td");     
+					nameBox.id='bitdskname_'+rip;
+					nameBox.innerHTML='<td id="bitdskname_'+rip+'">waiting..</td>';
+					pt.appendChild(nameBox);
+
+					var ipBox=document.createElement("td");     
+					ipBox.id='bitdskip';                   
+					ipBox.className="text-success";
+					ipBox.innerHTML='<td id="bitdskip">'+h.ip+'</td>';
+					pt.appendChild(ipBox);
+
+					var hashrateBox=document.createElement("td");  
+					hashrateBox.id='bitdskhash_'+rip;                      
+					hashrateBox.innerHTML='<td id="bitdskhash_'+rip+'">waiting..</td>';
+					pt.appendChild(hashrateBox);
+
+					var UptimeBox=document.createElement("td");
+					UptimeBox.id='bitdskuptime_'+rip;                       
+					UptimeBox.innerHTML='<td id="bitdskuptime_'+rip+'">waiting..</td>';
+					pt.appendChild(UptimeBox);
+
+					var AcceptedBox=document.createElement("td");
+					AcceptedBox.id='bitdskaccept_'+rip;                        
+					AcceptedBox.innerHTML='<td id="bitdskaccept_'+rip+'">waiting..</td>';
+					pt.appendChild(AcceptedBox);
+
+					var bsBox=document.createElement("td");
+					bsBox.id='bitdskbs_'+rip;                     
+					bsBox.innerHTML='<td id="bitdskbs_'+rip+'">waiting..</td>';
+					pt.appendChild(bsBox);
+
+					var versionBox=document.createElement("td");
+					versionBox.id='bitdskversion_'+rip;                        
+					versionBox.innerHTML='<td id="bitdskversion_'+rip+'">waiting..</td>';
+					pt.appendChild(versionBox);
+
+					var editBox=document.createElement("td");                        
+					editBox.innerHTML='<td><a id="bitdskedit" class="btn btn-info btn-sm" role="button" data-bs-toggle="modal" data-bs-target="#editModal" type="'+h.ip+'" onclick="bitdskedit(this.type)">Edit</a></td>';
+					pt.appendChild(editBox);
+
+					var restartBox=document.createElement("td");                        
+					restartBox.innerHTML='<td><a id="bitdskrestart" class="btn btn-warning btn-sm" role="button" data-bs-toggle="modal" data-bs-target="#restartModal" type="'+h.ip+'" onclick="bitdskrestart(this.type)">Reboot</a></td>';
+					pt.appendChild(restartBox);
+
+					var RemoveBox=document.createElement("td");                        
+					RemoveBox.innerHTML='<td><a id="bitdskremove" class="btn btn-danger btn-sm" role="button" type="'+h.ip+'" onclick="bitdskremove(this)">Remove</a></td>';
+					pt.appendChild(RemoveBox);
+
+					return pt;
+				}
+
+
+
+			},
+			error:function(error){
+				console.log(`Error ${error}`);
+			}
+		});
+	}
+
+	function loop_get_bitdsk_hashinfo(){
+		var columnData=[];
+		var columnIndex=1;
+		//console.log(columnIndex);
+		$('#bitdsk-swarm-tbody tr').each(function(){
+			var ip2 = $(this).find('td:eq('+columnIndex+')').text();
+			var rip2=ip2;
+			var reg2= new RegExp("\\.","g");
+			rip2=rip2.replace(reg2, '_');
+			// const Url='http://'+ip+'/api/system/gethash';
+			//console.log(rip2);
+			$.ajax({
+				url:'http://'+ip2+'/api/system/gethash',
+				type:"GET", //or POST
+				// data:data, //if the type is POST
+				//dataType:JSON, // or HTML,XML,TXT,jsonp
+				success:function(result){
+					console.log(result);
+					var myhashRate=result.hashRate;
+					myhashRate=myhashRate.toFixed(2)+" G";
+					$("#bitdskname_"+rip2).text(result.hostname);
+					$("#bitdskhash_"+rip2).text(myhashRate);
+					$("#bitdskuptime_"+rip2).text(result.uptimeSeconds +' s' );
+					$("#bitdskaccept_"+rip2).text(result.sharesAccepted+'/'+result.sharesRejected);
+					$("#bitdskbs_"+rip2).text(result.bestDiff);
+					$("#bitdskversion_"+rip2).text(result.minerversion);
+				},
+				error:function(error){
+					console.log(`Error ${error}`);
+				}
+			});
+		});
+	}
+
+	const exampleE2 = document.getElementById('bitdskreboot');
+    const popover2 = new bootstrap.Popover(exampleE2);
+
+	function Mbitdskrestart(){
+		const Url=debugip+'/api/system/restart';
+		$.ajax({
+			url:Url,
+			type:"POST", //or POST
+			// data:data, //if the type is POST
+			//dataType:JSON, // or HTML,XML,TXT,jsonp
+			success:function(result){
+				console.log(result);
+				// alert(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`);
+			}
+		});
+		// alert("System will restart shortly.");
+
+	}
+	$(function () {
+		get_swarminfo();
+		loop_get_bitdsk_hashinfo();
+		setInterval(function () {
+			loop_get_bitdsk_hashinfo();
+		}, 30000);//30
+
+
+	//hidden div
+	$(document).ready(function() {
+		let manualOverridden = false; // 标记是否手动干预
+		let previousWidth = $(window).width(); // 记录上一次窗口宽度
+
+
+		// 自动调整函数
+		function autoToggleDiv() {
+			if (!manualOverridden) {
+				if ($(window).width() <= 768) {
+					$("#leftmenu").hide();
+				} else {
+					$("#leftmenu").show();
+				}
+			}
+		}
+		// 初始化执行
+		autoToggleDiv();
+
+		// 窗口大小变化监听
+		$(window).on('resize', function() {
+			const currentWidth = $(window).width();
+			// 判断是否跨越阈值（768px）
+			if (
+				(currentWidth > 768 && previousWidth <= 768) ||
+				(currentWidth <= 768 && previousWidth > 768)
+			) {
+				manualOverridden = false; // 重置手动标记
+			}
+			previousWidth = currentWidth; // 更新记录值
+			autoToggleDiv(); // 执行自动调整
+		});
+		// 按钮点击事件
+			$('#hiddenleftmenu').click(function() {
+			$('#leftmenu').toggle(); // 切换显示状态
+			manualOverridden = true; // 标记为手动干预
+		});
+	});
+
+
+});
+
+</script>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html data-bs-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Wifi-Setup-Bitdsk Miner OS</title>
+	<link href="css/bootstrap.min.css" rel="stylesheet" >
+	<script src="js/bootstrap.bundle.min.js" ></script>
+	<script src="js/jquery.min.js"></script>
+    <style>
+        .reboot-popover {
+            --bs-popover-border-color: var(--bs-primary);
+            --bs-popover-header-bg: var(--bs-primary);
+            --bs-popover-header-color: var(--bs-primary);
+            --bs-popover-body-color:var(--bs-white);
+            --bs-popover-bg: var(--bs-primary);
+            --bs-popover-body-padding-x: 1rem;
+            --bs-popover-body-padding-y: .5rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+	<div class="row" style="margin-top: 35px;">
+		<div class="col">
+            <h1 style="text-align:center; margin-bottom: 35px;">Bitdsk Wifi Setup</h1>
+			<div class="row" style="margin-top: 15px;" id="settingall">
+                <form>
+                <div class="tab-content" id="nav-tabContent" style="margin-top: 15px;">
+                    <div class="tab-pane fade show active" id="nav-wifi" role="tabpanel" aria-labelledby="nav-wifi-tab">
+
+                        
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">WiFi SSID</label>
+                            </div>
+
+                            <div class="col">
+                                <div class="row">
+                                    <div class="col">
+                                        <input type="text" id="bitdsk-wifissid" class="form-control" onblur="this.value=this.value.trim()">
+                                    </div>
+                                    
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <span class="form-text">
+                                            Case sensitive.
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">WiFi Password</label>
+                            </div>
+                            <div class="col">
+                                <div class="row">
+                                    <div class="col">
+                                        <input type="text" id="bitdsk-wifiPassword" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <span class="form-text">
+                                            Case sensitive.
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+						<hr style="margin-top: 35px;margin-bottom: 35px;">
+                        
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool URL</label>
+                            </div>
+
+                            <div class="col">
+                                <div class="row">
+                                    <div class="col">
+                                        <input type="text" id="bitdsk-poolurl" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <span class="form-text">
+                                            Do not include 'stratum+tcp://' and ports.
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool Port</label>
+                            </div>
+
+                            <div class="col">
+                                <div class="row">
+                                    <div class="col">
+                                        <input type="number" id="bitdsk-poolport" class="form-control" >
+                                    </div>
+                                    
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool User</label>
+                            </div>
+
+                            <div class="col">
+                                <div class="row">
+                                    <div class="col">
+                                        <input type="text" id="bitdsk-pooluser" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="row align-items-center" style="margin-top: 15px;">
+                            <div class="col-2">
+                              <label class="col-form-label">Pool Password</label>
+                            </div>
+
+                            <div class="col">
+                                <div class="row">
+                                    <div class="col">
+                                        <input type="text" id="bitdsk-poolpassword" class="form-control" onkeyup="this.value=this.value.replace(/[ ]/g,'')">
+                                    </div>
+                                    
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <span class="form-text">
+                                            
+                                        </span>
+                                    </div>
+                                </div>                              
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                </div>
+                </form>
+            </div>
+
+            
+			
+			<div class="row" style="margin-top: 15px;">
+                <div class="col">
+				                    If you need more settings(For example, turn off static ip), you can open the full settings interface. <a href="/setting.html">here</a>
+                    <br><br>
+
+					You must restart this device after saving for changes to take effect.<br>
+					The pool settings can be modified later using a browser, so you can just set up wifi ssid and wifi password.
+				</div>
+			</div>
+
+			<hr style="margin-top: 15px;">
+
+            
+            <div class="row" style="margin-top: 15px;">
+                <div class="col-5">
+                    <style>
+                        .save-popover {
+                            --bs-popover-border-color: var(--bs-primary);
+                            --bs-popover-header-bg: var(--bs-primary);
+                            --bs-popover-header-color: var(--bs-primary);
+                            --bs-popover-body-color:var(--bs-white);
+                            --bs-popover-bg: var(--bs-primary);
+                            --bs-popover-body-padding-x: 1rem;
+                            --bs-popover-body-padding-y: .5rem;
+                        }
+                    </style>
+                    
+                    <a id="bitdsksave" tabindex="0" class="btn btn-primary" role="button" 
+                        data-bs-toggle="popover" data-bs-trigger="focus" 
+                        data-bs-custom-class="save-popover"
+                        
+                        data-bs-content="Save is OK, Please Reboot this device.">SAVE</a>
+                </div>
+                <div class="col">
+					<a tabindex="0"  class="btn btn-danger" id="bitdskreboot" onclick="Mbitdskrestart()" role="button" 
+							data-bs-toggle="popover2" data-bs-trigger="focus" 
+							data-bs-custom-class="reboot-popover"
+							
+							data-bs-content="System will restart shortly.">Reboot</a>
+
+						
+
+				</div>
+            </div>
+			<hr style="margin-top: 15px;">
+
+		</div>
+	</div>
+
+
+</div>
+
+</body>
+</html>
+<script>
+    var debugip="";
+    function get_sysinfo(){
+        const Url=debugip+'/api/system/info';
+        $.ajax({
+            url:Url,
+            type:"GET",
+            success:function(result){
+                $("#bitdsk-wifissid").attr("value",result.ssid);
+                $("#bitdsk-wifiPassword").attr("value",result.wifiPass);
+                $("#bitdsk-poolurl").attr("value",result.stratumURL);
+                $("#bitdsk-poolport").attr("value",result.stratumPort);
+                $("#bitdsk-pooluser").attr("value",result.stratumUser);
+                $("#bitdsk-poolpassword").attr("value",result.stratumPassword);
+                $("#settingall").show();
+                $("#bitdsksave").show();
+            },
+            error:function(error){
+                console.log(`Error ${error}`);
+            }
+        });
+
+    }
+    get_sysinfo();
+    $("#bitdsksave").click(function(){
+
+        let json={};
+        json.ssid= $("#bitdsk-wifissid").val();
+        json.wifiPass= $("#bitdsk-wifiPassword").val();
+        json.stratumURL= $("#bitdsk-poolurl").val();
+        var stratumPort_z= $("#bitdsk-poolport").val();
+        json.stratumPort= parseInt(stratumPort_z);
+        json.stratumUser= $("#bitdsk-pooluser").val();
+        json.stratumPassword= $("#bitdsk-poolpassword").val();
+        json2 = JSON.stringify(json);
+        $.ajax({
+            type: "PATCH",
+            url: debugip+"/api/wifi_setup",
+            contentType: "application/x-www-form-urlencoded",
+            data:json2,
+            processData: false,
+            contentType: false,
+            success: function (res) {
+                console.log(res);
+                get_sysinfo();
+            },
+            error:function(error){
+                console.log(`Error ${error}`);
+                get_sysinfo();
+            }
+        });
+        
+
+    });
+
+    const exampleEl = document.getElementById('bitdsksave');
+    const popover = new bootstrap.Popover(exampleEl);
+
+    const exampleE2 = document.getElementById('bitdskreboot');
+    const popover2 = new bootstrap.Popover(exampleE2);
+
+	function Mbitdskrestart(){
+		const Url=debugip+'/api/system/restart';
+		$.ajax({
+			url:Url,
+			type:"POST",
+			success:function(result){
+				console.log(result);
+			},
+			error:function(error){
+				console.log(`Error ${error}`);
+			}
+		});
+	}
+	$(function () {
+        $("#settingall").hide();
+        $("#bitdsksave").hide();
+	});
+</script>
