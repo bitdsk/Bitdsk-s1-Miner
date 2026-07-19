@@ -15,7 +15,7 @@ Bitdsk Miner S1 is an open-source ESP32 firmware designed for the Bitdsk S1 CYD 
 ## Hardware
 
 - ESP32-WROOM-32 (CYD dev board, 320x240 ILI9341/ST7789 LCD)
-- Optional cooling fan and temperature sensor
+
 
 ## Build
 
